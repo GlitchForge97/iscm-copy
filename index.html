@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ideal School & College - Excellence in Education</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Poppins:wght@100;300;400;500;600;700;800&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <div id="mobileWarning" class="mobile-warning">
+        <div class="warning-box">
+            <h2>Desktop Experience Recommended</h2>
+            <p>For the best experience, please view this site on a desktop device or enable desktop mode.</p>
+            <button onclick="document.getElementById('mobileWarning').style.display='none'" class="btn btn-primary">Continue Anyway</button>
+        </div>
+    </div>
+
+    
+    <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle Dark Mode">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+    </button>
+
+    
+    <button class="language-toggle" id="languageToggle" aria-label="Toggle Language">
+        <span class="lang-text">English</span>
+    </button>
+
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="https://i.ibb.co.com/8L1ppyfQ/ISC-LOGO.png" alt="ISC Logo" class="logo-img">
+                <div class="logo-text">
+                    <h1>ISC</h1>
+                    <span>Ideal School & College, Motijheel</span>
+                </div>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active" data-page="home" data-i18n="nav-home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-page="about" data-i18n="nav-about">About</a></li>
+                <li><a href="#academics" class="nav-link" data-page="academics" data-i18n="nav-academics">Academics</a></li>
+                <li><a href="#admission" class="nav-link" data-page="admission" data-i18n="nav-admission">Admission</a></li>
+                <li><a href="#results" class="nav-link" data-page="results" data-i18n="nav-results">Results</a></li>
+                <li><a href="#notice" class="nav-link" data-page="notice" data-i18n="nav-notice">Notice Board</a></li>
+                <li><a href="#gallery" class="nav-link" data-page="gallery" data-i18n="nav-gallery">Gallery</a></li>
+                <li><a href="#staff" class="nav-link" data-page="staff" data-i18n="nav-staff">Staff</a></li>
+                <li><a href="#contact" class="nav-link" data-page="contact" data-i18n="nav-contact">Contact</a></li>
+            </ul>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    
+    <div class="notice-banner" id="noticeBanner">
+        <div class="notice-banner-content">
+            <span class="notice-banner-icon">LIVE</span>
+            <p class="notice-banner-text" data-i18n="notice-text">Admission for 2025-26 session is now OPEN! Limited seats available. Apply now at your nearest campus.</p>
+            <button onclick="showPage('admission')" class="notice-banner-btn" data-i18n="notice-btn">Apply Now</button>
+        </div>
+    </div>
+
+    
+    <section id="home" class="page active">
+        
+        <div class="hero-section">
+            <div class="hero-background">
+                <div class="blob blob-1"></div>
+                <div class="blob blob-2"></div>
+                <div class="blob blob-3"></div>
+            </div>
+            
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title" data-i18n="hero-title">Excellence in Education</h1>
+                    <p class="hero-subtitle" data-i18n="hero-subtitle">Shaping minds, building futures since 1965</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="showPage('admission')" data-i18n="btn-apply">Apply Now</button>
+                        <button class="btn btn-secondary" onclick="showPage('results')" data-i18n="btn-results">View Results</button>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="school-building">
+                        <img src="https://iscm.edu.bd/storage/pages/home/settings/logos/U8FEmnIwZxoRoypCg8oXLEkSmS6HSdkUNawkiTDm.png" alt="School Building">
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="stats-container">
+                <div class="stat-card" data-target="30000">
+                    <div class="stat-number"><span class="counter">0</span>+</div>
+                    <p class="stat-label">Students</p>
+                </div>
+                <div class="stat-card" data-target="98">
+                    <div class="stat-number"><span class="counter">0</span>%</div>
+                    <p class="stat-label">Pass Rate</p>
+                </div>
+                <div class="stat-card" data-target="3">
+                    <div class="stat-number"><span class="counter">0</span></div>
+                    <p class="stat-label">Campuses</p>
+                </div>
+                <div class="stat-card" data-target="59">
+                    <div class="stat-number"><span class="counter">0</span>+</div>
+                    <p class="stat-label">Years</p>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="quick-links">
+            <div class="quick-card" onclick="showPage('admission')">
+                <div class="quick-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path>
+                        <polyline points="13 2 13 9 20 9"></polyline>
+                    </svg>
+                </div>
+                <h3 data-i18n="quick-admission">Admission Info</h3>
+                <p data-i18n="quick-admission-sub">Apply now for next session</p>
+            </div>
+            <div class="quick-card" onclick="showPage('results')">
+                <div class="quick-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <polyline points="19 12 12 19 5 12"></polyline>
+                    </svg>
+                </div>
+                <h3 data-i18n="quick-results">SSC Results</h3>
+                <p data-i18n="quick-results-sub">Check your SSC performance</p>
+            </div>
+            <div class="quick-card" onclick="showPage('contact')">
+                <div class="quick-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                </div>
+                <h3 data-i18n="quick-contact">Contact Us</h3>
+                <p data-i18n="quick-contact-sub">Get in touch today</p>
+            </div>
+        </div>
+
+        
+        <div class="news-section">
+            <h2 data-i18n="latest-updates">Latest Updates</h2>
+            <div class="news-ticker">
+                <div class="news-item"><span class="news-icon">UPDATE</span> <span data-i18n="news-1">Admission for 2025-26 session is now open! Limited seats available.</span></div>
+                <div class="news-item"><span class="news-icon">ACHIEVEMENT</span> <span data-i18n="news-2">Congratulations! 1,549 students achieved GPA 5 in SSC 2025.</span></div>
+                <div class="news-item"><span class="news-icon">EVENT</span> <span data-i18n="news-3">Annual Sports 2025 scheduled for March 15-17. Registration open now!</span></div>
+                <div class="news-item"><span class="news-icon">SUCCESS</span> <span data-i18n="news-4">SSC Results 2025 published with 97.95% pass rate!</span></div>
+            </div>
+        </div>
+
+        
+        <div class="about-snapshot">
+            <div class="snapshot-content">
+                <h2 data-i18n="about-title">About Ideal School & College</h2>
+                <p data-i18n="about-desc">Founded in 1965, ISC has been a beacon of educational excellence for over 59 years. With three premier campuses in Dhaka (Motijheel, Banasree, Mugda), we serve 30,000+ students with a commitment to holistic development and academic rigor.</p>
+                <a href="#" onclick="showPage('about')" class="link-btn" data-i18n="learn-more">Learn More →</a>
+            </div>
+            <div class="snapshot-features">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h4 data-i18n="feature-quality">Quality Education</h4>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h4 data-i18n="feature-staff">300+ Expert Staff</h4>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="9" y1="9" x2="15" y2="9"></line>
+                            <line x1="9" y1="15" x2="15" y2="15"></line>
+                        </svg>
+                    </div>
+                    <h4 data-i18n="feature-infrastructure">Modern Infrastructure</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="about" class="page">
+        <div class="page-container">
+            <h2 class="page-title" data-i18n="about-page-title">About ISC</h2>
+            
+            <div class="history-section">
+                <div class="history-content">
+                    <h3 data-i18n="history-title">Our History</h3>
+                    <p data-i18n="history-text">Ideal School & College was founded on <strong>March 15, 1965</strong> by the residents of Motijheel AGB Colony to provide quality education. Over nearly 60 years, we have grown from a single campus to a multi-campus institution serving over 30,000 students.</p>
+                    <p data-i18n="history-text2">With a <strong>98% board exam success rate</strong>, we continue to produce scholars and leaders who excel in academics and life.</p>
+                </div>
+                <div class="history-image">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Iscgate.jpg/1801px-Mapcarta.jpg" alt="School History">
+                </div>
+            </div>
+
+            <div class="mission-vision">
+                <div class="mv-card">
+                    <div class="mv-icon">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M50 20 L65 35 L50 50 L35 35 Z" fill="currentColor"/>
+                            <circle cx="50" cy="50" r="5" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="mission-title">Our Mission</h3>
+                    <p data-i18n="mission-text">To empower students with knowledge, skills, and values to excel in academics and life with integrity and responsibility.</p>
+                </div>
+                <div class="mv-card">
+                    <div class="mv-icon">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M50 15 L60 40 L85 40 L65 55 L75 80 L50 65 L25 80 L35 55 L15 40 L40 40 Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="vision-title">Our Vision</h3>
+                    <p data-i18n="vision-text">Creating global citizens who contribute positively to society through innovation, integrity, and continuous learning.</p>
+                </div>
+                <div class="mv-card">
+                    <div class="mv-icon">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M50 10 L65 30 L85 30 L70 45 L80 65 L50 50 L20 65 L30 45 L15 30 L35 30 Z" fill="currentColor"/>
+                            <circle cx="50" cy="50" r="25" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="values-title">Our Values</h3>
+                    <p data-i18n="values-text">Excellence, Integrity, Innovation, Inclusivity, and Community responsibility guide every decision and action.</p>
+                </div>
+            </div>
+
+            <h3 style="text-align: center; margin: 4rem 0 2rem;" data-i18n="campuses-title">Our Campuses</h3>
+            <div class="campus-grid">
+                <div class="campus-card">
+                    <img src="https://i.ibb.co.com/vxcjmfhC/image-2026-01-04-234127271.png" alt="Motijheel Campus">
+                    <h4 data-i18n="motijheel">Motijheel Campus</h4>
+                    <p class="campus-year" data-i18n="motijheel-sub">Est. 1965</p>
+                    <p data-i18n="motijheel-desc">The flagship campus serving 15,000+ students with modern infrastructure and six major buildings.</p>
+                    <p class="campus-location">📍 Lalmatia, Motijheel, Dhaka - 1000</p>
+                </div>
+                <div class="campus-card">
+                    <img src="https://i.ibb.co.com/JRygXGjv/image-2026-01-04-234018762.png" alt="Banasree Campus">
+                    <h4 data-i18n="banasree">Banasree Campus</h4>
+                    <p class="campus-year" data-i18n="banasree-sub">Modern Expansion</p>
+                    <p data-i18n="banasree-desc">A growing center of excellence serving 10,000+ students with state-of-the-art facilities.</p>
+                    <p class="campus-location">📍 Banasree, Dhaka - 1212</p>
+                </div>
+                <div class="campus-card">
+                    <img src="https://i.ibb.co.com/PGxwCW5j/image-2026-01-04-233938242.png" alt="Mugda Campus">
+                    <h4 data-i18n="mugda">Mugda Campus</h4>
+                    <p class="campus-year" data-i18n="mugda-sub">Future Leaders</p>
+                    <p data-i18n="mugda-desc">Our newest campus nurturing the next generation of scholars and innovators.</p>
+                    <p class="campus-location">📍 Mugda, Dhaka - 1214</p>
+                </div>
+            </div>
+
+            <div class="achievements-section">
+                <h3>Achievements & Recognition</h3>
+                <div class="achievements-grid">
+                    <div class="achievement achievement-card">
+                        <div class="achievement-icon">B</div>
+                        <h4>98%</h4>
+                        <p>Student Pass Rate</p>
+                        <span class="achievement-subtitle">Board Exams</span>
+                    </div>
+                    <div class="achievement achievement-card">
+                        <div class="achievement-icon">A</div>
+                        <h4>450+</h4>
+                        <p>A+ Students</p>
+                        <span class="achievement-subtitle">SSC/HSC</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="academics" class="page">
+        <div class="page-container">
+            <h2 class="page-title" data-i18n="academics-title">Academic Programs</h2>
+            
+            <div class="curriculum-section">
+                <h3 data-i18n="curriculum-title">Our Curriculum</h3>
+                <div class="curriculum-grid">
+                    <div class="curriculum-card">
+                        <h4 data-i18n="primary">Primary</h4>
+                        <p data-i18n="primary-grades">Grade 1-5</p>
+                        <ul>
+                            <li data-i18n="bangla-english">Bangla & English Medium</li>
+                            <li data-i18n="foundational">Foundational Skills</li>
+                            <li data-i18n="co-curricular">Co-curricular Activities</li>
+                        </ul>
+                    </div>
+                    <div class="curriculum-card">
+                        <h4 data-i18n="secondary">Secondary</h4>
+                        <p data-i18n="secondary-grades">Grade 6-10</p>
+                        <ul>
+                            <li data-i18n="science-commerce">Science & Commerce</li>
+                            <li data-i18n="board-prep">Board Preparation</li>
+                            <li data-i18n="competitive">Competitive Exams</li>
+                        </ul>
+                    </div>
+                    <div class="curriculum-card">
+                        <h4 data-i18n="higher-secondary">Higher Secondary</h4>
+                        <p data-i18n="higher-secondary-grades">Grade 11-12</p>
+                        <ul>
+                            <li data-i18n="science-arts">Science, Arts, Commerce</li>
+                            <li data-i18n="university-prep">University Prep</li>
+                            <li data-i18n="specialized">Specialized Subjects</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="subjects-section">
+                <h3 data-i18n="subjects-offered">Subjects Offered</h3>
+                <div class="subjects-grid">
+                    <div class="subject-group">
+                        <h4 data-i18n="subject-science">Science</h4>
+                        <p data-i18n="subject-science-list">Physics, Chemistry, Biology, Mathematics, ICT</p>
+                    </div>
+                    <div class="subject-group">
+                        <h4 data-i18n="subject-arts">Arts</h4>
+                        <p data-i18n="subject-arts-list">History, Geography, Economics, Psychology</p>
+                    </div>
+                    <div class="subject-group">
+                        <h4 data-i18n="subject-commerce">Commerce</h4>
+                        <p data-i18n="subject-commerce-list">Accounting, Business Studies, Economics</p>
+                    </div>
+                    <div class="subject-group">
+                        <h4 data-i18n="subject-languages">Languages</h4>
+                        <p data-i18n="subject-languages-list">Bangla, English, Arabic</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="performance-section">
+                <h3 data-i18n="performance-title">Academic Performance</h3>
+                <div class="performance-cards">
+                    <div class="perf-card">
+                        <div class="perf-number">450+</div>
+                        <p data-i18n="aplus-students">A+ Students (2024)</p>
+                    </div>
+                    <div class="perf-card">
+                        <div class="perf-number">98%</div>
+                        <p data-i18n="board-rate">Board Pass Rate</p>
+                    </div>
+                    <div class="perf-card">
+                        <div class="perf-number">15+</div>
+                        <p data-i18n="subject-masters">Subject Masters</p>
+                    </div>
+                    <div class="perf-card">
+                        <div class="perf-number">200+</div>
+                        <p data-i18n="honors-students">Honors Students</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="admission" class="page">
+        <div class="page-container">
+            <h2 class="page-title" data-i18n="admission-title">Admission Process</h2>
+            
+            <div class="admission-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4 data-i18n="step-apply">Apply Online</h4>
+                    <p data-i18n="step-apply-desc">Submit your application through our portal with required documents</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4 data-i18n="step-test">Entrance Test</h4>
+                    <p data-i18n="step-test-desc">Pass the admission test based on your current class and subjects</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4 data-i18n="step-interview">Interview</h4>
+                    <p data-i18n="step-interview-desc">Attend personal interview with our admission panel</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h4 data-i18n="step-enroll">Enrollment</h4>
+                    <p data-i18n="step-enroll-desc">Complete admission formalities and register for classes</p>
+                </div>
+            </div>
+
+            <div class="eligibility-section">
+                <h3 data-i18n="eligibility-title">Eligibility Criteria</h3>
+                <div class="eligibility-grid">
+                    <div class="eligibility-card">
+                        <h4 data-i18n="grade-1-3">Grade 1-3</h4>
+                        <p data-i18n="age-4-6">Age: 4-6 years | No entrance exam required</p>
+                    </div>
+                    <div class="eligibility-card">
+                        <h4 data-i18n="grade-4-5">Grade 4-5</h4>
+                        <p data-i18n="age-7-9">Age: 7-9 years | Entrance test in Bangla & Math</p>
+                    </div>
+                    <div class="eligibility-card">
+                        <h4 data-i18n="grade-6-8">Grade 6-8</h4>
+                        <p data-i18n="age-10-13">Age: 10-13 years | Entrance test & interview</p>
+                    </div>
+                    <div class="eligibility-card">
+                        <h4 data-i18n="grade-9-12">Grade 9-12</h4>
+                        <p data-i18n="age-based">Based on previous results | Interview & assessment</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="notices-section">
+                <h3 data-i18n="notice-title">Important Notices</h3>
+                <div class="notice-box">
+                    <div class="notice-item">
+                        <span class="notice-date notice-session" data-i18n="session-2025">2025-26 Session</span>
+                        <p data-i18n="admission-open">Admission for all classes is now open. Last date: May 31, 2025</p>
+                    </div>
+                    <div class="notice-item">
+                        <span class="notice-date" data-i18n="lottery-results">First Lottery Results</span>
+                        <p data-i18n="lottery-text">Published on April 15, 2025. Confirmation deadline: April 30, 2025</p>
+                    </div>
+                    <div class="notice-item">
+                        <span class="notice-date notice-fee" data-i18n="fee-structure">Fee Structure</span>
+                        <p data-i18n="fee-text">Download fee details from the admission portal</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3 data-i18n="ready-join">Ready to Join ISC?</h3>
+                <button class="btn btn-primary" data-i18n="apply-now">Apply Now</button>
+                <button class="btn btn-secondary" data-i18n="download">Download Form</button>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="results" class="page">
+        <div class="page-container">
+            <h2 class="page-title" data-i18n="results-title">Results & Analytics</h2>
+            
+            <div class="search-section">
+                <div class="search-box">
+                    <input type="text" id="studentId" data-i18n-placeholder="search-placeholder" placeholder="Enter Student ID (e.g., MU000001)" class="search-input">
+                    <button class="btn btn-primary" onclick="searchResults()" data-i18n="search-btn">Search Results</button>
+                </div>
+            </div>
+
+            <div id="resultsDisplay"></div>
+
+            <div class="class-analytics">
+                <h3 data-i18n="ssc-analysis">SSC Results 2025 - Performance Analysis</h3>
+                <div class="ssc-stats-grid">
+                    <div class="ssc-stat-card">
+                        <div class="stat-value">2,645</div>
+                        <p class="stat-label" data-i18n="total-examinees">Total Examinees</p>
+                    </div>
+                    <div class="ssc-stat-card">
+                        <div class="stat-value">2,640</div>
+                        <p class="stat-label" data-i18n="appeared">Appeared</p>
+                    </div>
+                    <div class="ssc-stat-card">
+                        <div class="stat-value">2,586</div>
+                        <p class="stat-label" data-i18n="passed">Passed</p>
+                    </div>
+                    <div class="ssc-stat-card">
+                        <div class="stat-value">97.95%</div>
+                        <p class="stat-label" data-i18n="pass-rate">Pass Rate</p>
+                    </div>
+                    <div class="ssc-stat-card">
+                        <div class="stat-value">1,549</div>
+                        <p class="stat-label" data-i18n="gpa5-achievers">GPA 5 Achievers</p>
+                    </div>
+                </div>
+
+                
+                <div class="ssc-result-visual">
+                    <div class="result-chart">
+                        <div class="pass-rate-circle">
+                            <svg viewBox="0 0 200 200" class="progress-circle">
+                                <circle cx="100" cy="100" r="90" class="progress-bg"></circle>
+                                <circle cx="100" cy="100" r="90" class="progress-fill" style="--percentage: 97.95"></circle>
+                            </svg>
+                            <div class="circle-text">
+                                <div class="percentage">97.95%</div>
+                                <div class="label">Pass Rate</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="result-breakdown">
+                        <div class="breakdown-item">
+                            <div class="breakdown-bar">
+                                <div class="bar-fill passed" style="width: 97.95%"></div>
+                            </div>
+                            <div class="breakdown-label">Passed: 2,586 students</div>
+                        </div>
+                        <div class="breakdown-item">
+                            <div class="breakdown-bar">
+                                <div class="bar-fill failed" style="width: 2.05%"></div>
+                            </div>
+                            <div class="breakdown-label">Did Not Pass: 54 students</div>
+                        </div>
+                        <div class="breakdown-item">
+                            <div class="breakdown-bar">
+                                <div class="bar-fill gpa5" style="width: 58.6%"></div>
+                            </div>
+                            <div class="breakdown-label">GPA 5 Achievers: 1,549 students (59.8%)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ssc-highlights">
+                    <h4>Key Highlights</h4>
+                    <ul>
+                        <li>ISC ranks among top-performing schools in Dhaka Board 2025</li>
+                        <li>Nearly 60% of passed students achieved the highest grade (GPA 5)</li>
+                        <li>Consistent academic excellence with strong student preparation</li>
+                        <li>Board Exam (EIIN 108277) - Dhaka Board</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="top-performers">
+                <h3 data-i18n="top-performers">Top Performers 2025</h3>
+                <div class="performers-grid">
+                    <div class="performer-card">
+                        <div class="rank">1</div>
+                        <h4>Fatima Akter</h4>
+                        <p>SSC 2025 | GPA 5.00</p>
+                    </div>
+                    <div class="performer-card">
+                        <div class="rank">2</div>
+                        <h4>Ahmed Hassan</h4>
+                        <p>SSC 2025 | GPA 5.00</p>
+                    </div>
+                    <div class="performer-card">
+                        <div class="rank">3</div>
+                        <h4>Tasnima Islam</h4>
+                        <p>SSC 2025 | GPA 5.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="notice" class="page">
+        <div class="page-container">
+            <h2 class="page-title" data-i18n="notice-board-title">Notice Board</h2>
+            
+            <div class="notice-filters">
+                <button class="filter-btn active" onclick="filterNotices('all')" data-i18n="notice-all">All</button>
+                <button class="filter-btn" onclick="filterNotices('academic')" data-i18n="notice-academic">Academic</button>
+                <button class="filter-btn" onclick="filterNotices('admission')" data-i18n="notice-admission">Admission</button>
+                <button class="filter-btn" onclick="filterNotices('event')" data-i18n="notice-event">Events</button>
+            </div>
+
+            <div class="notices-list">
+                <div class="notice-card" data-category="admission">
+                    <div class="notice-header">
+                        <span class="notice-badge">Admission</span>
+                        <span class="notice-date">May 2025</span>
+                    </div>
+                    <h4 data-i18n="notice-admission-title">Admission Open for 2025-26 Session</h4>
+                    <p data-i18n="notice-admission-text">Applications are now open for all classes. Limited seats available. Last date: May 31, 2025. Apply through the admission portal.</p>
+                </div>
+
+                <div class="notice-card" data-category="academic">
+                    <div class="notice-header">
+                        <span class="notice-badge">Academic</span>
+                        <span class="notice-date">April 2025</span>
+                    </div>
+                    <h4 data-i18n="notice-ssc-title">SSC Results Published</h4>
+                    <p data-i18n="notice-ssc-text">All SSC results are now available in the Results Portal. Congratulations to all students on their outstanding performance!</p>
+                </div>
+
+                <div class="notice-card" data-category="event">
+                    <div class="notice-header">
+                        <span class="notice-badge">Event</span>
+                        <span class="notice-date">March 2025</span>
+                    </div>
+                    <h4 data-i18n="notice-sports-title">Annual Sports 2025 - Registration Open</h4>
+                    <p data-i18n="notice-sports-text">Annual Sports event will be held on March 15-17, 2025. Register your participation now! All students are encouraged to participate.</p>
+                </div>
+
+                <div class="notice-card" data-category="academic">
+                    <div class="notice-header">
+                        <span class="notice-badge">Academic</span>
+                        <span class="notice-date">February 2025</span>
+                    </div>
+                    <h4 data-i18n="notice-exam-title">Exam Schedule - Class 6 to 10</h4>
+                    <p data-i18n="notice-exam-text">Pre-test examination schedule has been published. Check the academic calendar for dates. Prepare well!</p>
+                </div>
+
+                <div class="notice-card" data-category="admission">
+                    <div class="notice-header">
+                        <span class="notice-badge">Admission</span>
+                        <span class="notice-date">January 2025</span>
+                    </div>
+                    <h4 data-i18n="notice-lottery-title">First Lottery Results Released</h4>
+                    <p data-i18n="notice-lottery-text">First lottery results are now published. Confirmation must be completed within 7 days. Check your status in the portal.</p>
+                </div>
+
+                <div class="notice-card" data-category="event">
+                    <div class="notice-header">
+                        <span class="notice-badge">Event</span>
+                        <span class="notice-date">December 2024</span>
+                    </div>
+                    <h4 data-i18n="notice-book-title">Book Festival 2024 - Gallery Updated</h4>
+                    <p data-i18n="notice-book-text">Photos from our Book Festival 2024 are now available in the Gallery. Relive the amazing event!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="gallery" class="page">
+        <div class="page-container">
+            <h2 class="page-title" data-i18n="gallery-title">Events & Gallery</h2>
+            
+            <div class="gallery-grid">
+                <div class="gallery-card">
+                    <div class="gallery-image">
+                        <img src="https://iscm.edu.bd/storage/events/thumbnails/ZKaRt7bI3wCUSaitNGxiMazLzvacI360MYDbgW3L.webp" alt="School Festival">
+                        <div class="gallery-overlay">
+                            <h4 data-i18n="festival">School Festival 2025</h4>
+                        </div>
+                    </div>
+                    <p data-i18n="festival-desc">Cultural extravaganza celebrating ISC's vibrant student community</p>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="gallery-image">
+                        <img src="https://iscm.edu.bd/storage/events/thumbnails/o2nbeAXnni8HYuRTpSwbQyjzJkhRPAOX24vz9GZd.png" alt="Annual Exam">
+                        <div class="gallery-overlay">
+                            <h4 data-i18n="exam">Annual Exam 2025</h4>
+                        </div>
+                    </div>
+                    <p data-i18n="exam-desc">Assessment and evaluation showcasing student achievement</p>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="gallery-image">
+                        <img src="https://iscm.edu.bd/storage/photo_albums/covers/nt7YwEaVCsUOOvoQTxuJviYPgvtaBi8EuX7vEaqo.jpg" alt="Sports">
+                        <div class="gallery-overlay">
+                            <h4 data-i18n="sports">Annual Sports 2025</h4>
+                        </div>
+                    </div>
+                    <p data-i18n="sports-desc">Athletic competitions and inter-house events celebrating excellence</p>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="gallery-image">
+                        <img src="https://iscm.edu.bd/storage/photos/G7Wq5rvycwtuiMvNZoeYTWt73X78Gw3JEOsosh97.png" alt="BNCC">
+                        <div class="gallery-overlay">
+                            <h4 data-i18n="bncc">BNCC Program</h4>
+                        </div>
+                    </div>
+                    <p data-i18n="bncc-desc">National Cadet Corps training developing discipline and leadership</p>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="gallery-image">
+                        <img src="https://iscm.edu.bd/storage/photos/vcEMxVLrYOXW1mXOPnwSXpmUXt4uFSkNW8IyDVfX.png" alt="Book Giveaway">
+                        <div class="gallery-overlay">
+                            <h4 data-i18n="book-giveaway">Book Giveaway Program</h4>
+                        </div>
+                    </div>
+                    <p data-i18n="book-desc">Promoting literacy and knowledge sharing among students</p>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="gallery-image">
+                        <img src="https://iscm.edu.bd/storage/photos/pIXlzkiJz34ce8kEKmTUodw3eDB1y7RFgMtet3oK.png" alt="Parade">
+                        <div class="gallery-overlay">
+                            <h4 data-i18n="parade">Foundation Day Parade</h4>
+                        </div>
+                    </div>
+                    <p data-i18n="parade-desc">Grand procession celebrating ISC's legacy and achievement</p>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="gallery-image">
+                        <img src="https://iscm.edu.bd/storage/sliders/9JMA1gRTsrJGqjoX39V4jHMuDmWqGJWmiP67NSIw.png" alt="All Teachers">
+                        <div class="gallery-overlay">
+                            <h4 data-i18n="faculty">Teaching Faculty</h4>
+                        </div>
+                    </div>
+                    <p data-i18n="faculty-desc">Dedicated educators guiding student success across all disciplines</p>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="gallery-image">
+                        <img src="https://iscm.edu.bd/storage/sliders/Laj7FAuKkQbNtz7UynFb0bfWvqGd4EW2N39GqPbF.png" alt="All Teachers with Female Staff">
+                        <div class="gallery-overlay">
+                            <h4 data-i18n="staff-excellence">Staff Excellence</h4>
+                        </div>
+                    </div>
+                    <p data-i18n="staff-desc">Complete team of professionals dedicated to student welfare</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="staff" class="page">
+        <div class="page-container">
+            <h2 class="page-title" data-i18n="staff-title">Staff & Administration</h2>
+            
+            <div class="leadership-section">
+                <h3 data-i18n="leadership">Leadership</h3>
+                <div class="leadership-grid">
+                    <div class="leadership-card">
+                        <div class="staff-photo">
+                            <img src="https://iscm.edu.bd/storage/employee/photos/LTPOCCwA6t7kqjnKhTsHspSc65RZ5ZgZajXymePx.png" alt="President">
+                        </div>
+                        <h4>জনাব এস এম জহরুল ইসলাম</h4>
+                        <p class="position" data-i18n="position-president">President</p>
+                        <p class="bio" data-i18n="bio-president">Visionary leader and former Ministry official guiding ISC's strategic direction</p>
+                    </div>
+
+                    <div class="leadership-card">
+                        <div class="staff-photo">
+                            <img src="https://iscm.edu.bd/storage/employee/photos/HE9qxo0nXxk35KOC37GVVkqCySQGT4fEWBIwJEp1.png" alt="Principal">
+                        </div>
+                        <h4>লায়লা আক্তার</h4>
+                        <p class="position" data-i18n="position-principal">Acting Principal</p>
+                        <p class="bio" data-i18n="bio-principal">Dedicated educator leading academic excellence and student welfare</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="assistant-headmasters">
+                <h3 data-i18n="assistant-heads">Assistant Headmasters</h3>
+                <div class="staff-grid">
+                    <div class="staff-card">
+                        <div class="staff-photo">
+                            <img src="https://iscm.edu.bd/storage/employee/photos/ZYZ52bqbh3q4Sybx7eXqV7hac3gYnWeSTPFdJcLg.jpg" alt="Assistant">
+                        </div>
+                        <h4>শাহানা ইসলাম</h4>
+                        <p class="position">Assistant Head Master(Routine Duty)</p>
+                        <p class="campus-shift">Motijheel Morning Shift English Version</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="staff-photo">
+                            <img src="https://iscm.edu.bd/storage/employee/photos/mpMAArF2E4sFSVfx4qDRnhJ2TaFHQmL6wOgtzoJn.jpg" alt="Assistant">
+                        </div>
+                        <h4>মো: মোকছেদুল ইসলাম</h4>
+                        <p class="position">Assistant Head Master</p>
+                        <p class="campus-shift">Motijheel Day Shift English Version</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="staff-photo">
+                            <img src="https://iscm.edu.bd/storage/employee/photos/U15pNpYEmV0aZaHulwrCba7Uj9sGC7QFagqrOezy.jpg" alt="Assistant">
+                        </div>
+                        <h4>মো: মোফাজ্জল হোসেন</h4>
+                        <p class="position">Assistant Head Master</p>
+                        <p class="campus-shift">Motijheel Morning Shift Bangla Version</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="staff-photo">
+                            <img src="https://iscm.edu.bd/storage/employee/photos/OqtXczjxVoa3V4aIoRSEgJPgvvrswBs8NPPW2Jgg.jpg" alt="Assistant">
+                        </div>
+                        <h4>মো: জাহাঙ্গীর আলম</h4>
+                        <p class="position">Assistant Head Master</p>
+                        <p class="campus-shift">Motijheel Day Shift Bangla Version</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="staff-photo">
+                            <img src="https://iscm.edu.bd/storage/employee/photos/kSb1SfWkIxB5wQEveabBzPGabXcCfiQp0ZdJtfRf.jpg" alt="Assistant">
+                        </div>
+                        <h4>মল্লিক আমিরুল ইসলাম</h4>
+                        <p class="position">Assistant Head Master(Routine Duty)</p>
+                        <p class="campus-shift">Banasree Day Shift English Version</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="staff-photo">
+                            <img src="https://iscm.edu.bd/storage/employee/photos/adXJ8YDbNaFtSD9utoCHBSDkJ3R74lVSPwhZXiQP.jpg" alt="Assistant">
+                        </div>
+                        <h4>কলিম মুহাম্মদ মূর্শেদ</h4>
+                        <p class="position">Assistant Head Master</p>
+                        <p class="campus-shift">Banasree Morning Shift English Version</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="staff-photo">
+                            <img src="https://iscm.edu.bd/storage/employee/photos/cxSdgTJMjnY02P2tR3sktYs7omwXQ4jGh62xkSgd.png" alt="Assistant">
+                        </div>
+                        <h4>মোঃ সফিকুল আলম</h4>
+                        <p class="position">Assistant Head Master</p>
+                        <p class="campus-shift">Banasree Morning Shift Bangla Version</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="staff-photo">
+                            <img src="https://iscm.edu.bd/storage/employee/photos/F0oeJA45BBicDOaGHKAn89HtxrZTbma5x0hWo7Qm.jpg" alt="Assistant">
+                        </div>
+                        <h4>মো: মোয়াজ্জেম হোসেন</h4>
+                        <p class="position">Assistant Head Master</p>
+                        <p class="campus-shift">Banasree Day Shift Bangla Version</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="staff-photo">
+                            <img src="https://iscm.edu.bd/storage/employee/photos/MjVoq2omj6hePMAjvVMfbppc9ITg53PBVrE6HwmA.jpg" alt="Assistant">
+                        </div>
+                        <h4>এন. এম মঞ্জুরুল হক</h4>
+                        <p class="position">Assistant Head Master</p>
+                        <p class="campus-shift">Mugda Morning Shift English Version</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="staff-photo">
+                            <img src="https://iscm.edu.bd/storage/employee/photos/02VLEwfmF7H9Otl8MVNoxQOU31v2yuSO816JUa7O.jpg" alt="Assistant">
+                        </div>
+                        <h4>মো: আবু বকর ছিদ্দিক</h4>
+                        <p class="position">Assistant Head Master</p>
+                        <p class="campus-shift">Mugda Day Shift English Version</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="staff-photo">
+                            <img src="https://iscm.edu.bd/storage/employee/photos/1WfdZTw9MEtm9qhlTQ3n4xGRiAmKkYjjX9JaRvyv.jpg" alt="Assistant">
+                        </div>
+                        <h4>মোঃ রফিকুল ইসলাম</h4>
+                        <p class="position">Assistant Head Master</p>
+                        <p class="campus-shift">Mugda Day Shift Bangla Version</p>
+                    </div>
+
+                    <div class="staff-card">
+                        <div class="staff-photo">
+                            <img src="https://iscm.edu.bd/storage/employee/photos/hsRp1XO71gWgsbGfPzDK2Dz3G5pnxUZE1P8vCcL7.jpg" alt="Assistant">
+                        </div>
+                        <h4>মোহাম্মদ এমাম হোসাইন</h4>
+                        <p class="position">Assistant Head Master</p>
+                        <p class="campus-shift">Mugda Morning Shift Bangla Version</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="staff-highlights">
+                <h3>Faculty Highlights</h3>
+                <div class="highlights-grid">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"></path>
+                                <path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"></path>
+                            </svg>
+                        </div>
+                        <h4>200+ Teachers</h4>
+                        <p>Dedicated educators with master's degrees and specialized training</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6-6 6 6M3 18h18v-8H3z"></path>
+                                <path d="M9 14h6v4H9z"></path>
+                            </svg>
+                        </div>
+                        <h4>Award Winners</h4>
+                        <p>National and international award-winning faculty members</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                            </svg>
+                        </div>
+                        <h4>Subject Experts</h4>
+                        <p>Specialized teachers in STEM, humanities, and languages</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </div>
+                        <h4>Mentors & Guides</h4>
+                        <p>Committed to holistic development beyond academics</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="page">
+        <div class="page-container">
+            <h2 class="page-title" data-i18n="contact-title">Contact Us</h2>
+            
+            
+            <div class="visitors-stats">
+                <div class="visitors-card">
+                    <div class="visitors-icon">👥</div>
+                    <h3><span class="counter-live">12,847</span></h3>
+                    <p data-i18n="live-visitors">Live Visitors Today</p>
+                </div>
+                <div class="visitors-card">
+                    <div class="visitors-icon"></div>
+                    <h3><span class="counter-live">2,564,890</span></h3>
+                    <p data-i18n="total-visitors">Total Site Visitors</p>
+                </div>
+                <div class="visitors-card">
+                    <div class="visitors-icon"></div>
+                    <h3><span class="counter-live">45,230</span></h3>
+                    <p data-i18n="inquiries">Inquiries Received</p>
+                </div>
+                <div class="visitors-card">
+                    <div class="visitors-icon">⏱</div>
+                    <h3><span id="avgTime">4m 32s</span></h3>
+                    <p data-i18n="avg-time">Avg. Time on Site</p>
+                </div>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h4>Motijheel Campus (Main)</h4>
+                    <p>Lalmatia, Motijheel, Dhaka - 1000</p>
+                    <p class="live-location" data-i18n="campus-hours">LIVE - Campus Hours: 7 AM - 4 PM</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                    </div>
+                    <h4 data-i18n="mobile">Mobile Number</h4>
+                    <p>+880 1711-273586</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                    </div>
+                    <h4 data-i18n="phones">Phone Numbers</h4>
+                    <p>+880 2-18310177<br>+880 2-22440527<br>+880 2-7276200</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                    </div>
+                    <h4 data-i18n="email">Email</h4>
+                    <p>ismcbd@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="campuses-contact">
+                <h3 data-i18n="campuses">All Campus Locations</h3>
+                <div class="campuses-grid">
+                    <div class="campus-contact-card">
+                        <h4>Motijheel Campus</h4>
+                        <p>Lalmatia, Motijheel, Dhaka - 1000</p>
+                        <p> 01711-273586</p>
+                        <p>02-18310177</p>
+                        <p class="campus-live">LIVE - Open Now</p>
+                    </div>
+                    <div class="campus-contact-card">
+                        <h4>Banasree Campus</h4>
+                        <p>Banasree, Dhaka - 1212</p>
+                        <p> 01711-273586</p>
+                        <p> 02-22440527</p>
+                        <p class="campus-live">🔴 LIVE • Open Now</p>
+                    </div>
+                    <div class="campus-contact-card">
+                        <h4>Mugda Campus</h4>
+                        <p>Mugda, Dhaka - 1214</p>
+                        <p> 01711-273586</p>
+                        <p> 02-7276200</p>
+                        <p class="campus-live">🔴 LIVE • Open Now</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3 data-i18n="send-message">Send us a Message</h3>
+                <form id="contactForm">
+                    <input type="text" data-i18n-placeholder="form-name" placeholder="Your Name" class="form-input" required>
+                    <input type="email" data-i18n-placeholder="form-email" placeholder="Your Email" class="form-input" required>
+                    <input type="text" data-i18n-placeholder="form-subject" placeholder="Subject" class="form-input" required>
+                    <textarea data-i18n-placeholder="form-message" placeholder="Your Message" class="form-input" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary" data-i18n="form-send">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>About ISC</h4>
+                <p>Ideal School & College, founded in 1965, is committed to excellence in education. With 30,000+ students and 300+ staff across 3 campuses, we shape tomorrow's leaders.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#" onclick="showPage('home')">Home</a></li>
+                    <li><a href="#" onclick="showPage('about')">About</a></li>
+                    <li><a href="#" onclick="showPage('admission')">Admission</a></li>
+                    <li><a href="#" onclick="showPage('results')">Results</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+                    <li><a href="#" onclick="showPage('staff')">Staff</a></li>
+                    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+                    <li><a href="#" onclick="showPage('notice')">Notice Board</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p> Motijheel, Dhaka</p>
+                <p> +880 1711-273586</p>
+                <p> 02-18310177</p>
+                <p> ismcbd@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ideal School & College. All rights reserved. | Powered by GlitchForge</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
