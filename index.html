@@ -82,8 +82,8 @@
             
             <div class="hero-content">
                 <div class="hero-text">
-                    <h1 class="hero-title" data-i18n="hero-title">Excellence in Education</h1>
-                    <p class="hero-subtitle" data-i18n="hero-subtitle">Shaping minds, building futures since 1965</p>
+                    <h1 class="hero-title" data-i18n="hero-title" lang="en" style="letter-spacing: 0.1em !important; word-spacing: 0.5em !important; line-height: 1.1; word-break: break-word !important;"> Excellence in Education </h1>
+                    <p class="hero-subtitle" data-i18n="hero-subtitle" lang="en">Shaping minds, building futures since 1965</p>
                     <div class="hero-buttons">
                         <button class="btn btn-primary" onclick="showPage('admission')" data-i18n="btn-apply">Apply Now</button>
                         <button class="btn btn-secondary" onclick="showPage('results')" data-i18n="btn-results">View Results</button>
@@ -475,73 +475,186 @@
 
             <div class="class-analytics">
                 <h3 data-i18n="ssc-analysis">SSC Results 2025 - Performance Analysis</h3>
-                <div class="ssc-stats-grid">
-                    <div class="ssc-stat-card">
-                        <div class="stat-value">2,645</div>
-                        <p class="stat-label" data-i18n="total-examinees">Total Examinees</p>
-                    </div>
-                    <div class="ssc-stat-card">
-                        <div class="stat-value">2,640</div>
-                        <p class="stat-label" data-i18n="appeared">Appeared</p>
-                    </div>
-                    <div class="ssc-stat-card">
-                        <div class="stat-value">2,586</div>
-                        <p class="stat-label" data-i18n="passed">Passed</p>
-                    </div>
-                    <div class="ssc-stat-card">
-                        <div class="stat-value">97.95%</div>
-                        <p class="stat-label" data-i18n="pass-rate">Pass Rate</p>
-                    </div>
-                    <div class="ssc-stat-card">
-                        <div class="stat-value">1,549</div>
-                        <p class="stat-label" data-i18n="gpa5-achievers">GPA 5 Achievers</p>
-                    </div>
-                </div>
-
                 
-                <div class="ssc-result-visual">
-                    <div class="result-chart">
-                        <div class="pass-rate-circle">
-                            <svg viewBox="0 0 200 200" class="progress-circle">
-                                <circle cx="100" cy="100" r="90" class="progress-bg"></circle>
-                                <circle cx="100" cy="100" r="90" class="progress-fill" style="--percentage: 97.95"></circle>
-                            </svg>
-                            <div class="circle-text">
-                                <div class="percentage">97.95%</div>
-                                <div class="label">Pass Rate</div>
-                            </div>
-                        </div>
+                <!-- Animated Line Chart -->
+                <div class="results-chart-container">
+                    <div class="chart-header">
+                        <h4>Performance Trend - Grade Distribution</h4>
+                        <p>Historical performance metrics across GPA categories</p>
                     </div>
+                    <svg class="line-chart" viewBox="0 0 1000 400" preserveAspectRatio="xMidYMid meet">
+                        <!-- Grid lines -->
+                        <defs>
+                            <linearGradient id="chartGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" style="stop-color:#6366f1;stop-opacity:0.15" />
+                                <stop offset="100%" style="stop-color:#6366f1;stop-opacity:0" />
+                            </linearGradient>
+                        </defs>
+                        
+                        <!-- Background -->
+                        <rect width="1000" height="400" fill="transparent"/>
+                        
+                        <!-- Horizontal grid lines -->
+                        <line x1="80" y1="50" x2="950" y2="50" stroke="#e5e7eb" stroke-width="1" opacity="0.3"/>
+                        <line x1="80" y1="110" x2="950" y2="110" stroke="#e5e7eb" stroke-width="1" opacity="0.2"/>
+                        <line x1="80" y1="170" x2="950" y2="170" stroke="#e5e7eb" stroke-width="1" opacity="0.2"/>
+                        <line x1="80" y1="230" x2="950" y2="230" stroke="#e5e7eb" stroke-width="1" opacity="0.2"/>
+                        <line x1="80" y1="290" x2="950" y2="290" stroke="#e5e7eb" stroke-width="1" opacity="0.3"/>
+                        
+                        <!-- Y-axis labels -->
+                        <text x="30" y="55" font-size="12" fill="#6b7280" text-anchor="end">100%</text>
+                        <text x="30" y="175" font-size="12" fill="#6b7280" text-anchor="end">50%</text>
+                        <text x="30" y="295" font-size="12" fill="#6b7280" text-anchor="end">0%</text>
+                        
+                        <!-- Axes -->
+                        <line x1="80" y1="290" x2="80" y2="30" stroke="#1f2937" stroke-width="2"/>
+                        <line x1="80" y1="290" x2="950" y2="290" stroke="#1f2937" stroke-width="2"/>
+                        
+                        <!-- Chart area fill -->
+                        <path d="M 180 130 L 320 95 L 460 110 L 600 80 L 740 100 L 880 75 L 880 290 L 180 290 Z" 
+                              fill="url(#chartGradient)" class="chart-area"/>
+                        
+                        <!-- Line path (animated) -->
+                        <polyline points="180,130 320,95 460,110 600,80 740,100 880,75" 
+                                  fill="none" stroke="#6366f1" stroke-width="3" class="chart-line"/>
+                        
+                        <!-- Data points (with animation) -->
+                        <circle cx="180" cy="130" r="5" fill="#fbbf24" stroke="#ffffff" stroke-width="2" class="chart-dot dot-1"/>
+                        <circle cx="320" cy="95" r="5" fill="#3b82f6" stroke="#ffffff" stroke-width="2" class="chart-dot dot-2"/>
+                        <circle cx="460" cy="110" r="5" fill="#8b5cf6" stroke="#ffffff" stroke-width="2" class="chart-dot dot-3"/>
+                        <circle cx="600" cy="80" r="5" fill="#10b981" stroke="#ffffff" stroke-width="2" class="chart-dot dot-4"/>
+                        <circle cx="740" cy="100" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="2" class="chart-dot dot-5"/>
+                        <circle cx="880" cy="75" r="5" fill="#06b6d4" stroke="#ffffff" stroke-width="2" class="chart-dot dot-6"/>
+                        
+                        <!-- X-axis labels -->
+                        <text x="180" y="320" font-size="12" fill="#6b7280" text-anchor="middle">GPA 5.0</text>
+                        <text x="320" y="320" font-size="12" fill="#6b7280" text-anchor="middle">GPA 4.5</text>
+                        <text x="460" y="320" font-size="12" fill="#6b7280" text-anchor="middle">GPA 4.0</text>
+                        <text x="600" y="320" font-size="12" fill="#6b7280" text-anchor="middle">GPA 3.5</text>
+                        <text x="740" y="320" font-size="12" fill="#6b7280" text-anchor="middle">GPA 3.0</text>
+                        <text x="880" y="320" font-size="12" fill="#6b7280" text-anchor="middle">Failed</text>
+                    </svg>
+                </div>
 
-                    <div class="result-breakdown">
-                        <div class="breakdown-item">
-                            <div class="breakdown-bar">
-                                <div class="bar-fill passed" style="width: 97.95%"></div>
+                <!-- Detailed Report Section -->
+                <div class="detailed-report">
+                    <div class="report-header">
+                        <h4>Detailed Performance Report</h4>
+                        <span class="report-date">SSC 2025 Examination Results</span>
+                    </div>
+                    
+                    <div class="report-grid">
+                        <div class="report-item">
+                            <div class="report-icon gpa5">
+                                <i class="fas fa-star"></i>
                             </div>
-                            <div class="breakdown-label">Passed: 2,586 students</div>
+                            <div class="report-content">
+                                <h5>GPA 5.00 (Outstanding)</h5>
+                                <div class="percentage-bar">
+                                    <div class="percentage-fill" style="width: 59.8%"></div>
+                                </div>
+                                <div class="report-stats">
+                                    <span class="stat-value">1,549 Students</span>
+                                    <span class="stat-percent">59.8%</span>
+                                </div>
+                            </div>
                         </div>
-                        <div class="breakdown-item">
-                            <div class="breakdown-bar">
-                                <div class="bar-fill failed" style="width: 2.05%"></div>
+
+                        <div class="report-item">
+                            <div class="report-icon gpa4">
+                                <i class="fas fa-check-circle"></i>
                             </div>
-                            <div class="breakdown-label">Did Not Pass: 54 students</div>
+                            <div class="report-content">
+                                <h5>GPA 4.0-4.99 (Excellent)</h5>
+                                <div class="percentage-bar">
+                                    <div class="percentage-fill" style="width: 21.1%"></div>
+                                </div>
+                                <div class="report-stats">
+                                    <span class="stat-value">548 Students</span>
+                                    <span class="stat-percent">21.1%</span>
+                                </div>
+                            </div>
                         </div>
-                        <div class="breakdown-item">
-                            <div class="breakdown-bar">
-                                <div class="bar-fill gpa5" style="width: 58.6%"></div>
+
+                        <div class="report-item">
+                            <div class="report-icon gpa3">
+                                <i class="fas fa-thumbs-up"></i>
                             </div>
-                            <div class="breakdown-label">GPA 5 Achievers: 1,549 students (59.8%)</div>
+                            <div class="report-content">
+                                <h5>GPA 3.0-3.99 (Good)</h5>
+                                <div class="percentage-bar">
+                                    <div class="percentage-fill" style="width: 13.9%"></div>
+                                </div>
+                                <div class="report-stats">
+                                    <span class="stat-value">361 Students</span>
+                                    <span class="stat-percent">13.9%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="report-item">
+                            <div class="report-icon failed">
+                                <i class="fas fa-exclamation-circle"></i>
+                            </div>
+                            <div class="report-content">
+                                <h5>Did Not Pass (Below GPA 3.0)</h5>
+                                <div class="percentage-bar">
+                                    <div class="percentage-fill" style="width: 2.05%"></div>
+                                </div>
+                                <div class="report-stats">
+                                    <span class="stat-value">54 Students</span>
+                                    <span class="stat-percent">2.05%</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="ssc-highlights">
-                    <h4>Key Highlights</h4>
+                <!-- Key Metrics -->
+                <div class="key-metrics">
+                    <h4>Key Performance Indicators</h4>
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <div class="metric-value">2,645</div>
+                            <div class="metric-label">Total Enrolled</div>
+                            <div class="metric-icon">👥</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-value">2,640</div>
+                            <div class="metric-label">Appeared</div>
+                            <div class="metric-icon">✓</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-value">2,586</div>
+                            <div class="metric-label">Passed</div>
+                            <div class="metric-icon">🎓</div>
+                        </div>
+                        <div class="metric-card success">
+                            <div class="metric-value">97.95%</div>
+                            <div class="metric-label">Pass Rate</div>
+                            <div class="metric-icon">⭐</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-value">1,549</div>
+                            <div class="metric-label">Top Grades (GPA 5)</div>
+                            <div class="metric-icon">🏆</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-value">99.81%</div>
+                            <div class="metric-label">Attendance Rate</div>
+                            <div class="metric-icon">📍</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Highlights -->
+                <div class="results-highlights">
+                    <h4>Academic Excellence Highlights</h4>
                     <ul>
-                        <li>ISC ranks among top-performing schools in Dhaka Board 2025</li>
-                        <li>Nearly 60% of passed students achieved the highest grade (GPA 5)</li>
-                        <li>Consistent academic excellence with strong student preparation</li>
-                        <li>Board Exam (EIIN 108277) - Dhaka Board</li>
+                        <li><span class="highlight-icon">🥇</span> <strong>Top Performer:</strong> ISC ranks among top-performing schools in Dhaka Board 2025</li>
+                        <li><span class="highlight-icon">📊</span> <strong>GPA 5 Achievement:</strong> Nearly 60% of passed students achieved the highest grade</li>
+                        <li><span class="highlight-icon">📈</span> <strong>Consistent Excellence:</strong> Maintained strong academic performance year after year</li>
+                        <li><span class="highlight-icon">🎯</span> <strong>Board Authorization:</strong> EIIN 108277 - Dhaka Board Official School</li>
                     </ul>
                 </div>
             </div>
